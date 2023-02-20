@@ -8,4 +8,4 @@ Les passes a seguir han estat les següents:
 4. Triar "Generate new token" i després clicar "Generate new token (classic)".
 5. Donar nom al Tokken i triar l'opció per que no expiri. 
 6. A les opcions de sota habilitar les opcions "repo", "admin::repo_key" i "delete_repo".
-7.Cliacar en "Generate token".
+7. Clicar en "Generate token".
