@@ -1,0 +1,5 @@
+Com a base per el menú i el funcionament basic del joc he agafat com ajuda la teoria de Motors de Jocs del Moodle.
+EL primer que vaig modificar va ser el menu d'opcions per tal de poder escollir entre el mode "Normal" i el mode "infinit". Per tal de poder escollir el nivell en el que començar en el mode infinit em vaig ajudar amb el selector de quantitat de cartes que ja habia implementat pel mode normal. 
+El seguent pas que vaig implementar va ser aplicar un estil general per totes les pantalles i menus.
+Una vegada implementat l'estil vaig modificar el codi per tal de que lleguis les dades del menu d'opcions que operes en consecuencia. Rep l'infomració mitjançant un json i modifica varibales de temps, mode, nivell i nombre de cartes. Una vegada gestionada les dades és crea l'array amb el numero de cartes adient i es coloquen de manera aleatoria. Mitjançant un dos for es mostren i coloquen en la pantalla de joc en dues files separades i es comená el joc amb normalitat. 
+Un dels problemes trobats ha estat el rebre l'informació del menu d'opcions i gestionar el numero de cartes i la seva creacio i col·locació. 
